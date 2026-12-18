@@ -1,0 +1,7 @@
+chromadb>=1.5.9,<2
+langchain-core
+langchain-google-genai
+langgraph
+python-dotenv
+streamlit
+tokenizers>=0.13.2,<1.0
